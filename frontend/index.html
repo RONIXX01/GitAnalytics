@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Генератор отчётов</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Генерация отчёта проекта</h1>
+
+<div class="center-buttons">
+    <button id="generateBtn">Сгенерировать отчёт</button>
+    <button id="downloadBtn" style="display:none;">Скачать последний отчёт</button>
+</div>
+
+<p id="status"></p>
+
+<div id="history">
+    <h2>История отчётов</h2>
+    <div id="historyList"></div>
+</div>
+
+<div id="reportModal" class="modal">
+    <div class="modal-content">
+        <button class="close" id="closeModal">Закрыть</button>
+        <div class="zoom-buttons">
+            <button id="zoomIn">Увеличить</button>
+            <button id="zoomOut">Уменьшить</button>
+            <button id="resetZoom">Сбросить масштаб</button>
+        </div>
+        <iframe id="reportFrame"></iframe>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
